@@ -1,0 +1,12 @@
+{
+  "cmdInsert": "插入快捷键可视图",
+  "cmdOpenEditor": "打开快捷键可视图编辑器",
+  "cmdExportSvg": "导出快捷键可视图为 SVG",
+  "cmdExportPng": "导出快捷键可视图为 PNG",
+  "cmdImportKle": "导入 KLE 配列",
+  "cmdSettings": "键图设置",
+  "cmdDowngrade": "将当前快捷键可视图降级为普通代码块",
+  "cmdBackup": "导出 / 恢复快捷键可视图备份",
+  "cmdUpgradeBlocks": "代码块升级",
+  "topBarInsert": "插入快捷键可视图"
+}

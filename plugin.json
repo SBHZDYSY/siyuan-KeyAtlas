@@ -1,0 +1,49 @@
+{
+  "name": "siyuan-KeyAtlas",
+  "version": "0.5.34",
+  "minAppVersion": "3.9.1",
+  "backends": [
+    "windows",
+    "linux",
+    "darwin",
+    "ios",
+    "android",
+    "harmony",
+    "docker"
+  ],
+  "frontends": [
+    "desktop",
+    "desktop-window",
+    "mobile",
+    "browser-desktop",
+    "browser-mobile"
+  ],
+  "author": "MameKeyNote contributors / SiYuan port",
+  "url": "https://github.com/SBHZDYSY/siyuan-KeyAtlas",
+  "icon": "icon.png",
+  "preview": "preview.png",
+  "displayName": {
+    "default": "KeyAtlas",
+    "zh-CN": "键图"
+  },
+  "description": {
+    "default": "Insert an interactive visual keyboard shortcut map rendered as a native custom block.",
+    "zh-CN": "插入以原生自定义块渲染的交互式键盘快捷键可视图。"
+  },
+  "readme": {
+    "default": "README_en_US.md",
+    "zh-CN": "README.md",
+    "en": "README_en_US.md"
+  },
+  "keywords": [
+    "KeyAtlas",
+    "键图",
+    "keyboard",
+    "hotkey",
+    "shortcut",
+    "KLE",
+    "键盘",
+    "快捷键",
+    "快捷键可视图"
+  ]
+}

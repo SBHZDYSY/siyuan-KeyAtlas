@@ -1,0 +1,12 @@
+{
+  "cmdInsert": "Insert hotkey map",
+  "cmdOpenEditor": "Open hotkey map editor",
+  "cmdExportSvg": "Export hotkey map as SVG",
+  "cmdExportPng": "Export hotkey map as PNG",
+  "cmdImportKle": "Import KLE layout",
+  "cmdSettings": "KeyAtlas settings",
+  "cmdDowngrade": "Downgrade current hotkey map to a plain code block",
+  "cmdBackup": "Export / restore hotkey map backup",
+  "cmdUpgradeBlocks": "Upgrade hotkey blocks",
+  "topBarInsert": "Insert hotkey map"
+}
