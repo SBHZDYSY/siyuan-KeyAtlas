@@ -1,6 +1,6 @@
 {
   "name": "siyuan-KeyAtlas",
-  "version": "0.5.34",
+  "version": "0.5.35",
   "minAppVersion": "3.9.1",
   "backends": [
     "windows",
@@ -18,7 +18,7 @@
     "browser-desktop",
     "browser-mobile"
   ],
-  "author": "MameKeyNote contributors / SiYuan port",
+  "author": "SBHZDYSY",
   "url": "https://github.com/SBHZDYSY/siyuan-KeyAtlas",
   "icon": "icon.png",
   "preview": "preview.png",

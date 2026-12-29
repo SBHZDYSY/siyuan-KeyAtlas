@@ -8,6 +8,8 @@ You can import configurations from the [MameKeyNote official website](https://ma
 
 You can import layouts from the [keyboard-layout-editor](https://www.keyboard-layout-editor.com/) official website in JSON format.
 
+A companion [Keyboard Layout Editor UI-in-Chinese userscript](https://raw.githubusercontent.com/SBHZDYSY/siyuan-KeyAtlas/main/docs/kle-zh-cn.user.js) is also available to localize the website UI before exporting layouts (Tampermonkey required; if the install page does not appear, copy the script into a new Tampermonkey script).
+
 ## Highlights
 
 - **Edit directly on the keyboard map**: click a keycap to edit its action, short label, note, category, and modifiers; changes are written back to the block JSON immediately.

@@ -8,6 +8,8 @@
 
 可导入 [keyboard-layout-editor](https://www.keyboard-layout-editor.com/) 官网中的布局，支持json
 
+可搭配 [「Keyboard Layout Editor 界面中文化」油猴脚本](https://raw.githubusercontent.com/SBHZDYSY/siyuan-KeyAtlas/main/docs/kle-zh-cn.user.js) 使用，把官网界面汉化后再导出配列（需先安装 Tampermonkey；若打开链接未自动弹出安装页，复制脚本全文到 Tampermonkey 新建脚本即可）。
+
 ## 亮点
 
 - **可直接在键盘可视图上编辑**：点击键帽即可修改功能描述、简称、备注、分类和修饰键，结果实时写回块内 JSON。
